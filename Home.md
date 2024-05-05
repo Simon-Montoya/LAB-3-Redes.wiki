@@ -55,3 +55,17 @@ Se configuraron los servicios esenciales DHCP y DNS en servidores designados. El
 
 
 
+## Referencias
+
+[1] JareFilms. (2014, Noviembre 25). Tutorial Packet Tracer Configurar DHCP, Rip y Servidor de Email. [Video]. Disponible en: https://www.youtube.com/watch?v=xz6DFFsEkbs&t=761s. [Accedido: Mayo 5, 2024].
+
+
+[2] EL Profe Garcia. (2013, Enero 30). WEB & DNS Servidor con Cisco- Packet Tracer. [Video]. Disponible en: https://www.youtube.com/watch?v=JTAvQQ5PPmk. [Accedido: Mayo 5, 2024].
+
+
+[3] InicioNG. (2022, Mayo 20). Cisco Packet Tracer – video 3: Enrutamiento Dinámico RIPv2, creación y configuración de una red. [Video]. Disponible en:
+https://www.youtube.com/watch?v=tzqrFPQ8JpY&t=1446s . [Accedido: Mayo 5, 2024].
+
+
+
+
