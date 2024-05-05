@@ -25,6 +25,9 @@ Para comenzar, se empleó el cableado estructurado previamente establecido en la
 
 Aunque se habían realizado las conexiones correctamente, no se tenían las direcciones lógicas necesarias para que la red funcionara. Por lo cual es siguiente paso fue hacer el Subneteo de las 3 redes necesarias para la simulación, 
 
+![Captura de pantalla 2024-05-05 152007](https://github.com/Simon-Montoya/LAB-3-Redes/assets/159563090/94f0da4b-7ae2-4fd6-ae59-c0d2fb566e49)
+
+
 ## Configuración de Nodos Intermedios
 
 Ya después de haber hecho el Subneteo y haber obtenido las subredes para las VLANs al igual que los default Gateway y sus mascaras de subred se crearon, las VLANs en cada switch y el router de la red “Campus”
