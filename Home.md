@@ -13,6 +13,14 @@ Para comenzar, se empleó el cableado estructurado previamente establecido en la
 3. Soporte para el protocolo PVRST y 802.1Q trunking en las LANs.
 4. Soporte para el enrutamiento RIPv2 en las interfaces de los routers requeridos.
 
+![Captura de pantalla 2024-05-05 145850](https://github.com/Simon-Montoya/LAB-3-Redes/assets/159563090/3903c7a8-fbbe-419c-b5cb-f5306ca62c63)
+
+![Captura de pantalla 2024-05-05 145833](https://github.com/Simon-Montoya/LAB-3-Redes/assets/159563090/413cb8e9-f77d-417c-abc4-168154960e36)
+
+![Captura de pantalla 2024-05-05 145806](https://github.com/Simon-Montoya/LAB-3-Redes/assets/159563090/b46db44d-1b35-45e7-bdd6-70fe0b04e772)
+
+
+
 ## Subneteo
 
 Aunque se habían realizado las conexiones correctamente, no se tenían las direcciones lógicas necesarias para que la red funcionara. Por lo cual es siguiente paso fue hacer el Subneteo de las 3 redes necesarias para la simulación, 
@@ -21,6 +29,8 @@ Aunque se habían realizado las conexiones correctamente, no se tenían las dire
 
 Ya después de haber hecho el Subneteo y haber obtenido las subredes para las VLANs al igual que los default Gateway y sus mascaras de subred se crearon, las VLANs en cada switch y el router de la red “Campus”
 
+
+![Captura de pantalla 2024-05-05 145959](https://github.com/Simon-Montoya/LAB-3-Redes/assets/159563090/d5062b5d-60a7-48f1-aa4e-64ea1a8a107e)
 
 
 
@@ -31,3 +41,14 @@ Se realizó un esquema de direccionamiento IPv4 tomando en cuenta los espacios d
 ## Configuración de Servicios
 
 Se configuraron los servicios esenciales DHCP y DNS en servidores designados. El servidor DHCP se encargó de asignar direcciones IP dinámicas a los nodos terminales, mientras que el servidor DNS facilitó la resolución de nombres de dominio para acceder a la página web alojada en el servidor web.
+
+![Captura de pantalla 2024-05-05 145932](https://github.com/Simon-Montoya/LAB-3-Redes/assets/159563090/715a6e72-b86f-4026-8419-035c2be01bcd)
+
+![Captura de pantalla 2024-05-05 145911](https://github.com/Simon-Montoya/LAB-3-Redes/assets/159563090/bb13c16a-5f7d-4808-b2fd-db0f6a56dbf8)
+
+
+![Captura de pantalla 2024-05-05 150032](https://github.com/Simon-Montoya/LAB-3-Redes/assets/159563090/33ba3fae-cc35-4fb9-b659-aaf6f28e19ff)
+
+
+
+
